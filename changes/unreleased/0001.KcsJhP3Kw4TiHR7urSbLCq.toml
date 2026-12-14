@@ -1,0 +1,5 @@
+other = "[ImgBot] Optimize images"
+[[pull_requests]]
+uid = "1"
+author_uids = ["imgbot[bot]"]
+closes_threads = []
